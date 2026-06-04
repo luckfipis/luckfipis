@@ -42,10 +42,12 @@ Sou estudante de TI com foco em desenvolvimento Full Stack. Gosto de transformar
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [🏠 Landing Page](https://github.com/luckfipis/projeto-landing-page) | Landing page responsiva desenvolvida durante o curso DNC | HTML, CSS, JS |
-| [🏛️ Site de Arquitetura](https://github.com/luckfipis/Landing-Page-Site-de-Arquitetura) | Layout profissional para escritório de arquitetura | HTML, CSS |
-| [🎮 Guess Gaming](https://github.com/luckfipis/guessgaming) | Jogo de adivinhação desenvolvido para praticar lógica | CSS, JS |
-| [⏱️ Temporizador](https://github.com/luckfipis/Temporizador-simples-) | Temporizador funcional com interface limpa | JavaScript |
+| [📋 Cadastro com CRUD](https://github.com/luckfipis/Cadastro-com-crud) | Sistema de cadastro com criação, leitura, atualização e exclusão de dados | JavaScript |
+| [📮 Cadastro com CEP](https://github.com/luckfipis/Cadastro-com-cep) | Formulário de cadastro com busca automática de endereço via API ViaCEP | JavaScript |
+| [🎮 Jogo da Forca](https://github.com/luckfipis/Jogo-da-Forca) | Jogo da forca com lógica completa em JavaScript | JavaScript |
+| [✂️ Projeto Barbearia](https://github.com/luckfipis/projetobarbearia) | Landing page para barbearia com layout profissional | HTML, CSS |
+| [🎨 Agência Creative Web](https://github.com/luckfipis/agenciacreativeweb) | Site institucional para agência criativa | HTML, SCSS |
+| [⚖️ Calculadora IMC](https://github.com/luckfipis/calculadora-imc) | Calculadora de índice de massa corporal com resultado visual | CSS, JS |
 
 ---
 
