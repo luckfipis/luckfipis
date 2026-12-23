@@ -1,65 +1,31 @@
-<h1 align="center">Olá, eu sou o Lucas 👋</h1>
+# Lucas Pereira
 
-<p align="center">
-  Desenvolvedor Full Stack em formação • São Paulo, Brasil
-</p>
+**Desenvolvedor front-end júnior em Osasco, SP.** Já trabalhei na expedição, cuidei das metas de uma loja e vendi seguros. Hoje faço sistemas para esse trabalho.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/lucas-dos-santos-pereira-172a4b1b2/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Lucas%20Pereira-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <img src="https://img.shields.io/badge/Aberto%20a%20oportunidades-✓-2ea44f?style=flat" alt="Open to work" />
-</p>
+[Portfólio](https://luckfipis.github.io/portifolio/) | [LinkedIn](https://www.linkedin.com/in/lucas-dos-santos-pereira-172a4b1b2/) | [E-mail](mailto:lucasampe.ldsp@gmail.com)
 
----
+Procuro minha primeira vaga na área: júnior ou estágio, front-end ou full stack, remoto ou na região de São Paulo e Osasco.
 
-### Sobre mim
+## Projetos que saíram do trabalho
 
-Sou estudante de TI com foco em desenvolvimento Full Stack. Gosto de transformar ideias em interfaces funcionais e estou sempre aprendendo algo novo. Atualmente cursando tecnologia da informação e construindo projetos práticos para consolidar meus conhecimentos.
+[![Painel de expedição, com as docas, os caminhões e os pedidos de cada um](https://raw.githubusercontent.com/luckfipis/painel-expedicao/main/docs/tela.png)](https://luckfipis.github.io/painel-expedicao/)
 
-- 🎯 Objetivo: primeiro emprego como desenvolvedor
-- 📍 São Paulo, Brasil
-- 🎓 Cursando TI
-- 💬 Pode me chamar pra conversar sobre front-end, projetos ou oportunidades
-
----
-
-### Tecnologias
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
-</p>
-
----
-
-### Projetos em destaque
-
-| Projeto | Descrição | Tecnologias |
+| Projeto | O que resolve | Feito com |
 |---|---|---|
-| [📋 Cadastro com CRUD](https://github.com/luckfipis/Cadastro-com-crud) | Sistema de cadastro com criação, leitura, atualização e exclusão de dados | JavaScript |
-| [📮 Cadastro com CEP](https://github.com/luckfipis/Cadastro-com-cep) | Formulário de cadastro com busca automática de endereço via API ViaCEP | JavaScript |
-| [🎮 Jogo da Forca](https://github.com/luckfipis/Jogo-da-Forca) | Jogo da forca com lógica completa em JavaScript | JavaScript |
-| [✂️ Projeto Barbearia](https://github.com/luckfipis/projetobarbearia) | Landing page para barbearia com layout profissional | HTML, CSS |
-| [🎨 Agência Creative Web](https://github.com/luckfipis/agenciacreativeweb) | Site institucional para agência criativa | HTML, SCSS |
-| [⚖️ Calculadora IMC](https://github.com/luckfipis/calculadora-imc) | Calculadora de índice de massa corporal com resultado visual | CSS, JS |
+| **Painel de expedição**<br>[site](https://luckfipis.github.io/painel-expedicao/) e [código](https://github.com/luckfipis/painel-expedicao) | Mostra quais pedidos vão perder o caminhão, para a equipe saber o que separar primeiro | React, TypeScript, Vitest |
+| **Abrigo, cotação de seguros**<br>[site](https://luckfipis.github.io/cotacao-seguro/) e [código](https://github.com/luckfipis/cotacao-seguro) | Mostra o preço e também quanto a pessoa ainda paga se algo acontecer | React, TypeScript, Testing Library |
+| **Trajeto, rastreio de encomendas**<br>[site](https://luckfipis.github.io/rastreio-encomendas/) e [código](https://github.com/luckfipis/rastreio-encomendas) | Explica cada status em palavras simples e mostra a rota no mapa | React, TypeScript, TanStack Query, Leaflet |
+| **API de pedidos de delivery**<br>[código](https://github.com/luckfipis/api-pedidos) | Calcula a taxa pela distância e controla cada etapa da entrega | Python, FastAPI, SQLAlchemy, Docker |
 
----
+## O que já usei em projetos
 
-### Stats
+- **Telas:** React, TypeScript, JavaScript, Next.js, HTML, CSS, Sass e Tailwind CSS
+- **Testes e publicação:** Vitest, Jest, Testing Library, Git e GitHub Actions
+- **Servidor e dados:** APIs REST, Python com FastAPI, Node.js, SQL e Docker
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=luckfipis&show_icons=true&theme=default&hide_border=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luckfipis&layout=compact&theme=default&hide_border=true" />
-</p>
+## Formação
 
----
-
-<p align="center">
-  <i>Aberto a oportunidades de estágio e emprego júnior em desenvolvimento web.</i>
-</p>
+- Análise e Desenvolvimento de Sistemas, Centro Universitário FAM (cursando)
+- Especialização Front-End, EBAC (2026)
+- Desenvolvimento Full Stack, Escola DNC (2025)
+- Técnico em Logística, ITB Moacyr Domingues Sávio Veronezi (2018)
