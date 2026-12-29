@@ -14,6 +14,7 @@ Fiz esses pensando nos lugares onde trabalhei.
 
 | Projeto | O que faz | Feito com |
 |---|---|---|
+| **Na Medida, metas da loja**<br>[site](https://metas-loja.vercel.app/) e [código](https://github.com/luckfipis/metas-loja) | Mostra quanto a loja precisa vender hoje para bater a meta do mês, com vendas salvas no banco | Next.js, TypeScript, PostgreSQL, Vitest |
 | **Bipe, contagem de estoque**<br>[site](https://luckfipis.github.io/estoque-bipe/) e [código](https://github.com/luckfipis/estoque-bipe) | Lê os códigos de barras com a câmera do celular e mostra o que falta e o que sobra na prateleira | React, TypeScript, WebAssembly, Vitest |
 | **Painel de expedição**<br>[site](https://luckfipis.github.io/painel-expedicao/) e [código](https://github.com/luckfipis/painel-expedicao) | Mostra quais pedidos estão quase perdendo o caminhão, para a equipe separar esses primeiro | React, TypeScript, Vitest |
 | **Abrigo, cotação de seguros**<br>[site](https://luckfipis.github.io/cotacao-seguro/) e [código](https://github.com/luckfipis/cotacao-seguro) | Você cota casa, carro ou saúde e vê também quanto ainda sai do seu bolso se der algum problema | React, TypeScript, Testing Library |
