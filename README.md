@@ -1,31 +1,33 @@
 # Lucas Pereira
 
-**Desenvolvedor front-end júnior em Osasco, SP.** Já trabalhei na expedição, cuidei das metas de uma loja e vendi seguros. Hoje faço sistemas para esse trabalho.
+Oi, eu sou o Lucas, de Osasco. Trabalho com logística, já liderei a venda de seguros numa loja e faço faculdade de Análise e Desenvolvimento de Sistemas. Programo em React e TypeScript.
 
 [Portfólio](https://luckfipis.github.io/portifolio/) | [LinkedIn](https://www.linkedin.com/in/lucas-dos-santos-pereira-172a4b1b2/) | [E-mail](mailto:lucasampe.ldsp@gmail.com)
 
-Procuro minha primeira vaga na área: júnior ou estágio, front-end ou full stack, remoto ou na região de São Paulo e Osasco.
+Estou atrás da minha primeira vaga como dev. Pode ser júnior ou estágio, em front-end ou full stack, remoto ou aqui por São Paulo e Osasco.
 
-## Projetos que saíram do trabalho
+## Projetos
+
+Fiz esses pensando nos lugares onde trabalhei.
 
 [![Painel de expedição, com as docas, os caminhões e os pedidos de cada um](https://raw.githubusercontent.com/luckfipis/painel-expedicao/main/docs/tela.png)](https://luckfipis.github.io/painel-expedicao/)
 
-| Projeto | O que resolve | Feito com |
+| Projeto | O que faz | Feito com |
 |---|---|---|
-| **Painel de expedição**<br>[site](https://luckfipis.github.io/painel-expedicao/) e [código](https://github.com/luckfipis/painel-expedicao) | Mostra quais pedidos vão perder o caminhão, para a equipe saber o que separar primeiro | React, TypeScript, Vitest |
-| **Abrigo, cotação de seguros**<br>[site](https://luckfipis.github.io/cotacao-seguro/) e [código](https://github.com/luckfipis/cotacao-seguro) | Mostra o preço e também quanto a pessoa ainda paga se algo acontecer | React, TypeScript, Testing Library |
-| **Trajeto, rastreio de encomendas**<br>[site](https://luckfipis.github.io/rastreio-encomendas/) e [código](https://github.com/luckfipis/rastreio-encomendas) | Explica cada status em palavras simples e mostra a rota no mapa | React, TypeScript, TanStack Query, Leaflet |
-| **API de pedidos de delivery**<br>[código](https://github.com/luckfipis/api-pedidos) | Calcula a taxa pela distância e controla cada etapa da entrega | Python, FastAPI, SQLAlchemy, Docker |
+| **Painel de expedição**<br>[site](https://luckfipis.github.io/painel-expedicao/) e [código](https://github.com/luckfipis/painel-expedicao) | Mostra quais pedidos estão quase perdendo o caminhão, para a equipe separar esses primeiro | React, TypeScript, Vitest |
+| **Abrigo, cotação de seguros**<br>[site](https://luckfipis.github.io/cotacao-seguro/) e [código](https://github.com/luckfipis/cotacao-seguro) | Você cota casa, carro ou saúde e vê também quanto ainda sai do seu bolso se der algum problema | React, TypeScript, Testing Library |
+| **Trajeto, rastreio de encomendas**<br>[site](https://luckfipis.github.io/rastreio-encomendas/) e [código](https://github.com/luckfipis/rastreio-encomendas) | Troca o status da transportadora por português normal e mostra a rota no mapa | React, TypeScript, TanStack Query, Leaflet |
+| **API de pedidos de delivery**<br>[código](https://github.com/luckfipis/api-pedidos) | Recebe o pedido, cobra a entrega pela distância e não deixa pular etapa | Python, FastAPI, SQLAlchemy, Docker |
 
-## O que já usei em projetos
+## O que já usei
 
 - **Telas:** React, TypeScript, JavaScript, Next.js, HTML, CSS, Sass e Tailwind CSS
 - **Testes e publicação:** Vitest, Jest, Testing Library, Git e GitHub Actions
 - **Servidor e dados:** APIs REST, Python com FastAPI, Node.js, SQL e Docker
 
-## Formação
+## O que estudei
 
-- Análise e Desenvolvimento de Sistemas, Centro Universitário FAM (cursando)
+- Análise e Desenvolvimento de Sistemas, Centro Universitário FAM (ainda cursando)
 - Especialização Front-End, EBAC (2026)
 - Desenvolvimento Full Stack, Escola DNC (2025)
 - Técnico em Logística, ITB Moacyr Domingues Sávio Veronezi (2018)
