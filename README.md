@@ -14,6 +14,7 @@ Fiz esses pensando nos lugares onde trabalhei.
 
 | Projeto | O que faz | Feito com |
 |---|---|---|
+| **Virada, tarefas do turno**<br>[site](https://luckfipis.github.io/quadro-turno/) e [código](https://github.com/luckfipis/quadro-turno) | Quadro de arrastar cartões que monta o resumo para o próximo turno, com o que parou e por quê | React, TypeScript, dnd-kit, Vitest |
 | **Na Medida, metas da loja**<br>[site](https://metas-loja.vercel.app/) e [código](https://github.com/luckfipis/metas-loja) | Mostra quanto a loja precisa vender hoje para bater a meta do mês, com vendas salvas no banco | Next.js, TypeScript, PostgreSQL, Vitest |
 | **Bipe, contagem de estoque**<br>[site](https://luckfipis.github.io/estoque-bipe/) e [código](https://github.com/luckfipis/estoque-bipe) | Lê os códigos de barras com a câmera do celular e mostra o que falta e o que sobra na prateleira | React, TypeScript, WebAssembly, Vitest |
 | **Painel de expedição**<br>[site](https://luckfipis.github.io/painel-expedicao/) e [código](https://github.com/luckfipis/painel-expedicao) | Mostra quais pedidos estão quase perdendo o caminhão, para a equipe separar esses primeiro | React, TypeScript, Vitest |
